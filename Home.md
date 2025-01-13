@@ -2,8 +2,6 @@ Welcome to the Muanify wiki!
 
 # Overview
 
-**Overview of Muanify**  
-
 Muanify is an innovative e-commerce app that facilitates seamless buying, selling, and exchanging of products tailored to users' needs and preferences. It offers an effortless shopping experience with convenient interactions, enticing promotions, and real-time seller-buyer communication. Sellers can easily showcase their products, while buyers discover vouchers through engaging videos, mini-games, and events. With diverse payment methods and a wide range of products, Muanify supports sellers in boosting sales and income. Additionally, the platform empowers service providers with efficient resource management, including access control, server health monitoring, consumer trend analysis, and the creation of events and vouchers.
 
 # Table of contents
