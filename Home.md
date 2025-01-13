@@ -19,9 +19,11 @@ Muanify is an innovative e-commerce app that facilitates seamless buying, sellin
 
 # Technologies
 
-    Spring Boot
+    Spring Boot and microservice
+    ↳ Config server, gateway, RestAPI, JWT
     PostgreSql, Redis, Cassandra
     Elasticsearch, Kafka, Keycloak
-    Mockito
+    Mockito, Testcontainer
     Jenkins, Git
     Docker, Kubernetes (K8S) with Helm, ArgoCD
+    Prometheus and Grafana
