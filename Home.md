@@ -15,3 +15,4 @@ Muanify is an innovative e-commerce app that facilitates seamless buying, sellin
 8. Process design document
 9. Coding standards document for Spring Boot
 10. Testing Document
+11. Installation Instructions
