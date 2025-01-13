@@ -1,4 +1,4 @@
-Welcome to the Muanify wiki!
+Welcome to the Muanify document!
 
 # Overview
 
