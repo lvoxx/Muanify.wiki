@@ -16,3 +16,6 @@ Muanify is an innovative e-commerce app that facilitates seamless buying, sellin
 9. Coding standards document for Spring Boot
 10. Testing Document
 11. Installation Instructions
+
+# Technologies
+` Spring Boot, PostgreSql, Redis, Cassandra, Elasticsearch, Kafka, Keycloak, Jenkins, Git, Docker, Kubernetes (K8S) with Helm, ArgoCD`
